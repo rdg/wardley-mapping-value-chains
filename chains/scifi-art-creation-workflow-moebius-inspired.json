@@ -1,0 +1,70 @@
+{
+  "action": "new",
+  "title": "Scifi Art Creation Workflow (Moebius-inspired)",
+  "userNeed": "I want to create original science fiction artwork in the style of Jean Giraud (Moebius), blending organic futurism, intricate linework, atmospheric depth, and surreal worldbuilding.",
+  "components": [
+    {
+      "id": "moebius_style_analysis",
+      "label": "Moebius Style Research & Deconstruction",
+      "dependsOn": []
+    },
+    {
+      "id": "concept_theming",
+      "label": "Concept & Theming for Sci-Fi Narrative",
+      "dependsOn": [
+        "moebius_style_analysis"
+      ]
+    },
+    {
+      "id": "lofi_reference_moodboard",
+      "label": "Low-Fi Moodboarding & Silhouette Exploration",
+      "dependsOn": [
+        "concept_theming"
+      ]
+    },
+    {
+      "id": "character_environment_sketching",
+      "label": "Rough Character & Environment Sketching (Lo-fi)",
+      "dependsOn": [
+        "lofi_reference_moodboard"
+      ]
+    },
+    {
+      "id": "inverted_line_art",
+      "label": "Inverted Line Art / Contour Definition",
+      "dependsOn": [
+        "character_environment_sketching"
+      ]
+    },
+    {
+      "id": "atmospheric_shading",
+      "label": "Atmospheric Shading & Value Layering",
+      "dependsOn": [
+        "inverted_line_art"
+      ]
+    },
+    {
+      "id": "signature_color_palettes",
+      "label": "Signature Moebius-Inspired Color Palettes",
+      "dependsOn": [
+        "atmospheric_shading"
+      ]
+    },
+    {
+      "id": "fine_detail_embedding",
+      "label": "Fine Detail Embedding (Textures, Machinery, Clothing)",
+      "dependsOn": [
+        "signature_color_palettes"
+      ]
+    },
+    {
+      "id": "final_composition_refinement",
+      "label": "Final Composition Refinement & Storytelling Polish",
+      "dependsOn": [
+        "fine_detail_embedding"
+      ]
+    }
+  ],
+  "notes": "Moebius’s style combines free-flowing line work, minimal but expressive shading, and dreamlike sci-fi settings — avoid over-categorization; stay loose early. His compositions often use perspective illusion and aerial depth cues. Key tools: fine-liners, ink washes, and watercolor glazes. Risks include stylistic mimicry vs. authentic evolution; aim for *Moebius as a mindset* (imagination + precision), not just visual mimicry.",
+  "forkedFrom": null
+}

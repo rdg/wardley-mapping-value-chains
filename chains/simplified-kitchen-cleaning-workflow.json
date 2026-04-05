@@ -1,0 +1,56 @@
+{
+  "action": "update",
+  "forkedFrom": "Kitchen Cleaning Task Assistant",
+  "title": "Simplified Kitchen Cleaning Workflow",
+  "userNeed": "I want a clear, high-level sequence to clean my kitchen efficiently without getting overwhelmed",
+  "components": [
+    {
+      "id": "setup",
+      "label": "Setup — gather supplies, clear large items",
+      "dependsOn": []
+    },
+    {
+      "id": "declutter_and_put_away",
+      "label": "Declutter & Put Away — remove unnecessary items, return misplaced objects",
+      "dependsOn": [
+        "setup"
+      ]
+    },
+    {
+      "id": "dry_dust",
+      "label": "Dry Dust — top-down (cabinets, shelves, appliances)",
+      "dependsOn": [
+        "declutter_and_put_away"
+      ]
+    },
+    {
+      "id": "clean_surfaces",
+      "label": "Clean Surfaces — countertops, backsplash, appliance exteriors",
+      "dependsOn": [
+        "dry_dust"
+      ]
+    },
+    {
+      "id": "sanitize_sink",
+      "label": "Sanitize Sink — scrub basin, faucet, drain",
+      "dependsOn": [
+        "clean_surfaces"
+      ]
+    },
+    {
+      "id": "floor_cleaning",
+      "label": "Floor Cleaning — sweep/vacuum then mop",
+      "dependsOn": [
+        "sanitize_sink"
+      ]
+    },
+    {
+      "id": "final_check",
+      "label": "Final Check — quick visual review, touch-ups if needed",
+      "dependsOn": [
+        "floor_cleaning"
+      ]
+    }
+  ],
+  "notes": "Reduced detail but retained critical dependencies (e.g., dry dust before wet cleaning to avoid smeared debris). Include a checklist of must-have supplies (all-in-one spray, microfiber cloths, scrub brush) to avoid mid-task interruptions. Tip: Use timer for each major stage (e.g., 5 min dry dust, 10 min floor)."
+}

@@ -1,0 +1,44 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Hello Greeting Value Chain",
+  "userNeed": "To acknowledge someone’s presence respectfully and efficiently while initiating a conversation.",
+  "components": [
+    {
+      "id": "context_analysis",
+      "label": "Assess social context and relationship",
+      "dependsOn": []
+    },
+    {
+      "id": "greeting_selection",
+      "label": "Select appropriate greeting",
+      "dependsOn": [
+        "context_analysis"
+      ]
+    },
+    {
+      "id": "delivery_timing",
+      "label": "Choose optimal timing (e.g., eye contact, pause in activity)",
+      "dependsOn": [
+        "greeting_selection"
+      ]
+    },
+    {
+      "id": "verbal_delivery",
+      "label": "Deliver greeting verbally or in writing",
+      "dependsOn": [
+        "greeting_selection",
+        "delivery_timing"
+      ]
+    },
+    {
+      "id": "nonverbal_cues",
+      "label": "Add appropriate nonverbal cues (smile, nod, gesture)",
+      "dependsOn": [
+        "greeting_selection",
+        "delivery_timing"
+      ]
+    }
+  ],
+  "notes": "Consider cultural norms, formality level, and medium (in-person vs digital). A well-executed greeting builds rapport and sets a positive tone for interaction."
+}

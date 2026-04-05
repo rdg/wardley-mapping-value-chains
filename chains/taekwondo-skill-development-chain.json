@@ -1,0 +1,64 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Taekwondo Skill Development Chain",
+  "userNeed": "I want to improve my taekwondo skills — technique, conditioning, strategy, and competition readiness",
+  "components": [
+    {
+      "id": "basic_stances_and_movement",
+      "label": "Basic stances and movement drills",
+      "dependsOn": []
+    },
+    {
+      "id": "poomsae_practice",
+      "label": "Poomsae (forms) practice and refinement",
+      "dependsOn": [
+        "basic_stances_and_movement"
+      ]
+    },
+    {
+      "id": "kicking_drills",
+      "label": "Kicking technique drills (front, roundhouse, side, spin kicks)",
+      "dependsOn": [
+        "basic_stances_and_movement"
+      ]
+    },
+    {
+      "id": "self_defence_techniques",
+      "label": "Self-defence techniques and application drills",
+      "dependsOn": [
+        "basic_stances_and_movement",
+        "kicking_drills"
+      ]
+    },
+    {
+      "id": "physical_conditioning",
+      "label": "Physical conditioning (strength, flexibility, endurance)",
+      "dependsOn": []
+    },
+    {
+      "id": "sparring_practice",
+      "label": "Sparring practice (controlled, then free sparring)",
+      "dependsOn": [
+        "kicking_drills",
+        "self_defence_techniques"
+      ]
+    },
+    {
+      "id": "strategy_and_tactics",
+      "label": "Strategy and tactical planning for competition",
+      "dependsOn": [
+        "sparring_practice"
+      ]
+    },
+    {
+      "id": "competition_preparation",
+      "label": "Competition preparation (rules, ranking, mental prep)",
+      "dependsOn": [
+        "strategy_and_tactics",
+        "physical_conditioning"
+      ]
+    }
+  ],
+  "notes": "Start with fundamentals (stances, movement, condition) before advancing to complexity. Weakness in flexibility or conditioning can bottleneck poomsae/sparring quality. Consider mental preparation and video analysis as enablers later in the chain."
+}

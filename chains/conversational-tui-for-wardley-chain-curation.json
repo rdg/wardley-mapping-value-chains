@@ -1,0 +1,49 @@
+{
+  "action": "new",
+  "title": "Conversational TUI for Wardley Chain Curation",
+  "userNeed": "I want to collaboratively build, edit, and evolve Wardley maps through natural-language interaction in a terminal-based interface",
+  "components": [
+    {
+      "id": "interaction_parser",
+      "label": "Natural language command parser for TUI",
+      "dependsOn": []
+    },
+    {
+      "id": "chain_validator",
+      "label": "Structural validation of Wardley chain topology",
+      "dependsOn": [
+        "interaction_parser"
+      ]
+    },
+    {
+      "id": "component_suggester",
+      "label": "Context-aware suggestions for missing or alternative components",
+      "dependsOn": [
+        "chain_validator"
+      ]
+    },
+    {
+      "id": "dependency_resolver",
+      "label": "Detect and resolve circular or invalid dependencies",
+      "dependsOn": [
+        "component_suggester"
+      ]
+    },
+    {
+      "id": "visualization_adapter",
+      "label": "Render Wardley chain as ASCII/text-based map in terminal",
+      "dependsOn": [
+        "dependency_resolver"
+      ]
+    },
+    {
+      "id": "history_tracker",
+      "label": "Versioned change log and undo capability",
+      "dependsOn": [
+        "visualization_adapter"
+      ]
+    }
+  ],
+  "notes": "Start with CLI-first design — support input like 'add persona editor to developer workflow, depends on API gateway'. Key gaps: handling ambiguous references (e.g., 'it'), supporting partial edits without full chain rebuild, and ensuring terminal display stays readable for chains >10 components. Prioritise robust validation early to prevent invalid graph states.",
+  "forkedFrom": null
+}

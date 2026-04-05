@@ -1,0 +1,49 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Pancake Making Process",
+  "userNeed": "I want to make pancakes quickly, reliably, and with minimal equipment or expertise.",
+  "components": [
+    {
+      "id": "ingredient_gathering",
+      "label": "Gather ingredients (flour, eggs, milk, leavening agent, optional sweetener/fat)",
+      "dependsOn": []
+    },
+    {
+      "id": "equipment_setup",
+      "label": "Prepare tools (mixing bowl, whisk/spoon, pan/griddle, spatula)",
+      "dependsOn": []
+    },
+    {
+      "id": "batter_preparation",
+      "label": "Mix dry and wet ingredients separately, then combine into smooth batter",
+      "dependsOn": [
+        "ingredient_gathering",
+        "equipment_setup"
+      ]
+    },
+    {
+      "id": "pan_heating",
+      "label": "Preheat pan/griddle and apply minimal fat (oil or butter)",
+      "dependsOn": [
+        "equipment_setup"
+      ]
+    },
+    {
+      "id": "cooking_pancakes",
+      "label": "Pour batter, cook until bubbles form and edges set, then flip",
+      "dependsOn": [
+        "batter_preparation",
+        "pan_heating"
+      ]
+    },
+    {
+      "id": "serving",
+      "label": "Plate pancakes, add toppings (maple syrup, fruit, etc.)",
+      "dependsOn": [
+        "cooking_pancakes"
+      ]
+    }
+  ],
+  "notes": "Key dependencies: batter must be prepared before cooking; pan must be hot before pouring. Common failure points: overmixing batter (causes toughness), incorrect pan temperature (burns or raw centers). Optional upgrades: rested batter, precise measurements (e.g., grams), non-stick surface to reduce fat."
+}

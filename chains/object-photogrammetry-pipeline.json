@@ -1,0 +1,70 @@
+{
+  "action": "new",
+  "title": "Object Photogrammetry Pipeline",
+  "userNeed": "I want to capture multiple photos of a physical object and reconstruct an accurate 3D mesh using photogrammetry",
+  "components": [
+    {
+      "id": "subject_preparation",
+      "label": "Subject Preparation",
+      "dependsOn": []
+    },
+    {
+      "id": "photo_capture_setup",
+      "label": "Photo Capture Setup (lighting, rotation, camera)",
+      "dependsOn": [
+        "subject_preparation"
+      ]
+    },
+    {
+      "id": "image_acquisition",
+      "label": "Image Acquisition (consistent exposure, overlap)",
+      "dependsOn": [
+        "photo_capture_setup"
+      ]
+    },
+    {
+      "id": "feature_matching",
+      "label": "Feature Detection & Matching Across Images",
+      "dependsOn": [
+        "image_acquisition"
+      ]
+    },
+    {
+      "id": "camera_pose_estimation",
+      "label": "Camera Pose Estimation (Structure from Motion)",
+      "dependsOn": [
+        "feature_matching"
+      ]
+    },
+    {
+      "id": "dense_reconstruction",
+      "label": "Dense Point Cloud Generation",
+      "dependsOn": [
+        "camera_pose_estimation"
+      ]
+    },
+    {
+      "id": "mesh_generation",
+      "label": "Mesh Generation (e.g. Poisson reconstruction)",
+      "dependsOn": [
+        "dense_reconstruction"
+      ]
+    },
+    {
+      "id": "texture_mapping",
+      "label": "Texture Mapping onto Mesh",
+      "dependsOn": [
+        "mesh_generation"
+      ]
+    },
+    {
+      "id": "mesh_cleaning_and_optimization",
+      "label": "Mesh Cleaning & Optimization (removal of noise, decimation)",
+      "dependsOn": [
+        "texture_mapping"
+      ]
+    }
+  ],
+  "notes": "Key dependencies: accurate camera pose estimation is critical for correct alignment; lighting consistency directly impacts feature matching success. Gaps: calibration of camera lenses (distortion correction) is often omitted but crucial for metric accuracy. Risk: complex reflective or transparent surfaces cause high failure rates in feature matching—require matte spray or structured lighting.",
+  "forkedFrom": null
+}

@@ -1,0 +1,89 @@
+{
+  "action": "update",
+  "forkedFrom": null,
+  "title": "Korean Language Learning for Taekwondo Practitioners",
+  "userNeed": "I want to learn Korean to better understand taekwondo terminology, instructions, and cultural context",
+  "components": [
+    {
+      "id": "basic_hangul_reading",
+      "label": "Learn Hangul (Korean alphabet) — reading and pronunciation basics",
+      "dependsOn": []
+    },
+    {
+      "id": "taekwondo_vocabulary",
+      "label": "Learn taekwondo-specific Korean terms (e.g., charyut, kibon, dan)",
+      "dependsOn": [
+        "basic_hangul_reading"
+      ]
+    },
+    {
+      "id": "essential_phrases",
+      "label": "Learn essential phrases used in dojang (salutation, commands, count)",
+      "dependsOn": [
+        "taekwondo_vocabulary"
+      ]
+    },
+    {
+      "id": "simple_sentence_structure",
+      "label": "Understand basic Korean sentence structure and particles (subject/object)",
+      "dependsOn": [
+        "taekwondo_vocabulary"
+      ]
+    },
+    {
+      "id": "listening_practice",
+      "label": "Listening comprehension (instructor demos, traditional chants, sparring calls)",
+      "dependsOn": [
+        "essential_phrases",
+        "simple_sentence_structure"
+      ]
+    },
+    {
+      "id": "pronunciation_and_tone",
+      "label": "Refine pronunciation and intonation (especially aspirated/checked consonants)",
+      "dependsOn": [
+        "basic_hangul_reading"
+      ]
+    },
+    {
+      "id": "cultural_context",
+      "label": "Learn Korean cultural norms and etiquette relevant to martial arts (bowing, hierarchy)",
+      "dependsOn": [
+        "essential_phrases",
+        "listening_practice"
+      ]
+    },
+    {
+      "id": "active_communication",
+      "label": "Practice active communication — asking questions, describing techniques in Korean",
+      "dependsOn": [
+        "listening_practice",
+        "cultural_context"
+      ]
+    },
+    {
+      "id": "progress_assessment_points",
+      "label": "Define measurable checkpoints (e.g., identify 10 terms per week, record self-practice audio)",
+      "dependsOn": [
+        "basic_hangul_reading",
+        "taekwondo_vocabulary",
+        "essential_phrases"
+      ]
+    },
+    {
+      "id": "roleplay_scenarios",
+      "label": "Simulate dojang scenarios (e.g., answering roll call, explaining atechnique)",
+      "dependsOn": [
+        "active_communication"
+      ]
+    },
+    {
+      "id": "feedback_loop",
+      "label": "Establish feedback loop — record sessions, get instructor corrections, track errors over time",
+      "dependsOn": [
+        "roleplay_scenarios"
+      ]
+    }
+  ],
+  "notes": "Track vocabulary recall rate (e.g., flashcards + spaced repetition), comprehension speed (seconds to respond to command), and self-speech fluency (sentence length, error rate). Use a simple log: weekly mini-tests, monthly recordings for comparison. Ask your instructor to grade 1–3 phrases per class — tiny incremental feedback beats infrequent high-stakes testing."
+}

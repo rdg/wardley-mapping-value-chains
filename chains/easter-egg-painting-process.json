@@ -1,0 +1,47 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Easter Egg Painting Process",
+  "userNeed": "I want to paint Easter eggs cleanly, safely, and with minimal specialized tools or mess.",
+  "components": [
+    {
+      "id": "egg_preparation",
+      "label": "Blow out raw eggs or use hard-boiled eggs, clean and dry shells",
+      "dependsOn": []
+    },
+    {
+      "id": "material_gathering",
+      "label": "Gather paints (food-safe dyes, acrylics, or tempera), brushes, vinegar (for dye fixing), paper towels",
+      "dependsOn": []
+    },
+    {
+      "id": "surface_preparation",
+      "label": "Prepare workspace (lay down newspaper or wax paper, set up drying rack)",
+      "dependsOn": []
+    },
+    {
+      "id": "dye_preparation",
+      "label": "Mix dye solution (water, food coloring, 1 tsp vinegar per ½ cup water)",
+      "dependsOn": [
+        "material_gathering"
+      ]
+    },
+    {
+      "id": "dipping_or_painting",
+      "label": "Dip eggs in dye or paint with brushes — allow to dry between layers",
+      "dependsOn": [
+        "egg_preparation",
+        "dye_preparation",
+        "surface_preparation"
+      ]
+    },
+    {
+      "id": "finishing_touches",
+      "label": "Add details (stencils, stickers, glitter glue), seal if needed (food-safe varnish for non-edible display)",
+      "dependsOn": [
+        "dipping_or_painting"
+      ]
+    }
+  ],
+  "notes": "Key dependencies: surface prep prevents mess; dye needs vinegar for colour intensity and adhesion. Safety note: use food-safe dyes if eggs will be eaten; for blown-out eggs, ensure thorough cleaning to avoid salmonella risk. Pro tip: chill eggs before dyeing for more vibrant results."
+}

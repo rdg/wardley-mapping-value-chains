@@ -1,0 +1,57 @@
+{
+  "action": "new",
+  "title": "Geometric Easter Egg Painting Workflow",
+  "userNeed": "I want to paint hard-boiled or plastic Easter eggs with geometric patterns",
+  "components": [
+    {
+      "id": "egg_preparation",
+      "label": "Egg Preparation (cleaning, drying)",
+      "dependsOn": []
+    },
+    {
+      "id": "pattern_planning",
+      "label": "Pattern Planning (sketching / digitally designing)",
+      "dependsOn": [
+        "egg_preparation"
+      ]
+    },
+    {
+      "id": "tape_masking",
+      "label": "Tape Masking for geometric edges",
+      "dependsOn": [
+        "pattern_planning"
+      ]
+    },
+    {
+      "id": "paint_selection",
+      "label": "Paint Selection (acrylic, fabric, or egg-specific dyes)",
+      "dependsOn": [
+        "pattern_planning"
+      ]
+    },
+    {
+      "id": "paint_application",
+      "label": "Paint Application (brushes, sponges, stencils)",
+      "dependsOn": [
+        "tape_masking",
+        "paint_selection"
+      ]
+    },
+    {
+      "id": "mask_removal",
+      "label": "Remove Masking Tape (while paint is still slightly wet for crisp edges)",
+      "dependsOn": [
+        "paint_application"
+      ]
+    },
+    {
+      "id": "sealant_coating",
+      "label": "Sealant Coating (clear varnish or food-safe seal if used for hunting)",
+      "dependsOn": [
+        "mask_removal"
+      ]
+    }
+  ],
+  "notes": "For crisp geometric lines, use low-tack painter's tape and remove it before the paint fully cures. Consider layering: base coat first, then masked geometric overlays. For plastic eggs, non-toxic acrylics work best; for real shells, use egg-safe dyes and sealants to prevent cracking or odor.",
+  "forkedFrom": null
+}

@@ -1,0 +1,81 @@
+{
+  "action": "update",
+  "title": "Color Blind User Color Template Workflow Chain",
+  "userNeed": "As a color blind user, I want to save and load named color templates/scenarios so I can reuse consistent palettes across projects without redefining them each time.",
+  "components": [
+    {
+      "id": "color_selection_tool",
+      "label": "Color selection tool (picker or input)",
+      "dependsOn": []
+    },
+    {
+      "id": "color_processing_engine",
+      "label": "Color processing engine (validate and normalize RGB/HEX/HSL)",
+      "dependsOn": [
+        "color_selection_tool"
+      ]
+    },
+    {
+      "id": "named_color_lookup",
+      "label": "Named color lookup (match closest human-readable name like 'cerulean' or 'crimson')",
+      "dependsOn": [
+        "color_processing_engine"
+      ]
+    },
+    {
+      "id": "name_based_color_search",
+      "label": "Name-based color search (search by partial name, return top 3 closest matches with swatches)",
+      "dependsOn": [
+        "named_color_lookup"
+      ]
+    },
+    {
+      "id": "color_value_display",
+      "label": "Color value display (show RGB/HEX/HSL components)",
+      "dependsOn": [
+        "color_processing_engine"
+      ]
+    },
+    {
+      "id": "user_feedback_mechanism",
+      "label": "User feedback mechanism (confirm/rename choice or adjust value)",
+      "dependsOn": [
+        "named_color_lookup",
+        "color_value_display"
+      ]
+    },
+    {
+      "id": "accessibility_layer",
+      "label": "Accessibility layer (contrast, screen-reader labels,语音提示)",
+      "dependsOn": [
+        "named_color_lookup",
+        "color_value_display",
+        "name_based_color_search"
+      ]
+    },
+    {
+      "id": "template_builder",
+      "label": "Template builder (group selected colors with names and metadata)",
+      "dependsOn": [
+        "user_feedback_mechanism",
+        "accessibility_layer"
+      ]
+    },
+    {
+      "id": "template_storage",
+      "label": "Template storage (save/load templates locally or in cloud)",
+      "dependsOn": [
+        "template_builder"
+      ]
+    },
+    {
+      "id": "scenario_loader",
+      "label": "Scenario loader (select and apply saved templates/scenarios)",
+      "dependsOn": [
+        "template_storage"
+      ]
+    }
+  ],
+  "notes": "Added 'name_based_color_search' component to support entering a color name and seeing the top 3 closest matches with swatches. It leverages named_color_lookup for fuzzy matching and accessibility_layer to ensure swatch rendering meets contrast needs. Dependency chain updated accordingly.",
+  "forkedFrom": null
+}

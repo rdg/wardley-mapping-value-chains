@@ -1,0 +1,70 @@
+{
+  "action": "new",
+  "title": "Kitchen Cleaning Task Assistant",
+  "userNeed": "I want a clear, step-by-step guide to clean my kitchen efficiently and thoroughly",
+  "components": [
+    {
+      "id": "preparation",
+      "label": "Preparation (gather tools, remove items from surfaces)",
+      "dependsOn": []
+    },
+    {
+      "id": "decluttering",
+      "label": "Declutter (remove unnecessary items, clear countertops)",
+      "dependsOn": [
+        "preparation"
+      ]
+    },
+    {
+      "id": "surface_dusting",
+      "label": "Dust surfaces (top-down: cabinets, backsplash, appliance tops)",
+      "dependsOn": [
+        "decluttering"
+      ]
+    },
+    {
+      "id": "appliance_cleaning",
+      "label": "Appliance cleaning (microwave, oven, fridge exterior)",
+      "dependsOn": [
+        "surface_dusting"
+      ]
+    },
+    {
+      "id": "countertop_wiping",
+      "label": "Countertop wiping (disinfect, scrub stains)",
+      "dependsOn": [
+        "appliance_cleaning"
+      ]
+    },
+    {
+      "id": "sink_sanitizing",
+      "label": "Sink sanitizing (degrease, disinfect faucet)",
+      "dependsOn": [
+        "countertop_wiping"
+      ]
+    },
+    {
+      "id": "floor_sweeping",
+      "label": "Floor sweeping/vacuuming",
+      "dependsOn": [
+        "sink_sanitizing"
+      ]
+    },
+    {
+      "id": "floor_mopping",
+      "label": "Floor mopping (appropriate solution for tile/vinyl)",
+      "dependsOn": [
+        "floor_sweeping"
+      ]
+    },
+    {
+      "id": "final_inspection",
+      "label": "Final inspection (touch-ups, check for missed spots)",
+      "dependsOn": [
+        "floor_mopping"
+      ]
+    }
+  ],
+  "notes": "Use colour-coded microfiber cloths to avoid cross-contamination (e.g., red for surfaces, blue for glass). Schedule deep-cleaning tasks (oven interior, fridge interior) weekly or bi-weekly to maintain standards. Critical dependency: drying surfaces after cleaning to prevent water spots and bacterial growth.",
+  "forkedFrom": null
+}

@@ -1,0 +1,59 @@
+{
+  "action": "new",
+  "title": "Geometric Easter Egg Painting",
+  "userNeed": "I want to decorate hard-boiled or blown Easter eggs with precise, repeating geometric shapes (e.g., stripes, dots, triangles, hexagons) using household or craft supplies",
+  "components": [
+    {
+      "id": "egg_preparation",
+      "label": "Egg preparation and hardening",
+      "dependsOn": []
+    },
+    {
+      "id": "design_planning",
+      "label": "Design & pattern sketching",
+      "dependsOn": [
+        "egg_preparation"
+      ]
+    },
+    {
+      "id": "material_selection",
+      "label": "Selection of painting tools and colours",
+      "dependsOn": [
+        "egg_preparation"
+      ]
+    },
+    {
+      "id": "stencils_or_guides",
+      "label": "Creation or use of geometric stencils / guides",
+      "dependsOn": [
+        "design_planning",
+        "material_selection"
+      ]
+    },
+    {
+      "id": "base_coating",
+      "label": "Application of base colour (dye or paint)",
+      "dependsOn": [
+        "egg_preparation",
+        "material_selection"
+      ]
+    },
+    {
+      "id": "geometric_painting",
+      "label": "Application of geometric pattern layers",
+      "dependsOn": [
+        "base_coating",
+        "stencils_or_guides"
+      ]
+    },
+    {
+      "id": "sealing_and_curing",
+      "label": "Sealant application and drying",
+      "dependsOn": [
+        "geometric_painting"
+      ]
+    }
+  ],
+  "notes": "User needs steady hands, fine-tipped tools (e.g., brush pens, masking tape for clean edges), and possibly a lazy susan or egg holder. For durability on real eggs, consider using acrylic paint + clear food-safe sealant (e.g., shellac). Alternative: use wooden or plastic eggs for reusable practice. Pattern repetition is easiest with protractors, compasses, or digital templates printed on stickers.",
+  "forkedFrom": null
+}

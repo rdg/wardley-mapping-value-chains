@@ -1,0 +1,42 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "How to Say Hello — Culturally Adaptive Greeting Guide",
+  "userNeed": "To choose and deliver an appropriate greeting for a specific cultural, situational, and relational context.",
+  "components": [
+    {
+      "id": "context_identification",
+      "label": "Identify cultural background, formality level, and setting (e.g., workplace, social, digital)",
+      "dependsOn": []
+    },
+    {
+      "id": "greeting_inventory",
+      "label": "Compile context-appropriate greeting options (verbal, non-verbal, written)",
+      "dependsOn": [
+        "context_identification"
+      ]
+    },
+    {
+      "id": "greeting_selection",
+      "label": "Select greeting matching intent (warmth, respect, brevity)",
+      "dependsOn": [
+        "greeting_inventory"
+      ]
+    },
+    {
+      "id": "delivery_practice",
+      "label": "Refine delivery (tone, pace, eye contact, timing)",
+      "dependsOn": [
+        "greeting_selection"
+      ]
+    },
+    {
+      "id": "feedback_integration",
+      "label": "Observe and adjust based on recipient’s response",
+      "dependsOn": [
+        "delivery_practice"
+      ]
+    }
+  ],
+  "notes": "A greeting like 'hello' may translate to 'bonjour', 'ciao', 'guten Tag', or 'konichiwa' — but timing, gesture (e.g., bow vs handshake), and tone dramatically affect reception. For digital channels, punctuation and capitalization (e.g., 'Hi!' vs 'hi.') convey intent."
+}

@@ -1,0 +1,56 @@
+{
+  "action": "update",
+  "forkedFrom": null,
+  "title": "Geometric Easter Egg Painting Guide",
+  "userNeed": "To create festive Easter eggs with precise, artistic geometric patterns using accessible materials and techniques.",
+  "components": [
+    {
+      "id": "material_selection",
+      "label": "Select materials (eggs, dyes/resists, tools for geometry like stencils/compasses/tape)",
+      "dependsOn": []
+    },
+    {
+      "id": "egg_preparation",
+      "label": "Clean, degrease, and optionally pre-dye eggs for contrast/base layer",
+      "dependsOn": [
+        "material_selection"
+      ]
+    },
+    {
+      "id": "geometric_layout_design",
+      "label": "Plan pattern (e.g., stripes, triangles, tessellations) and mark guide lines on egg surface",
+      "dependsOn": [
+        "egg_preparation"
+      ]
+    },
+    {
+      "id": "pattern_application",
+      "label": "Apply resist or masked sections (tape, wax, glue) before dyeing to define geometric zones",
+      "dependsOn": [
+        "geometric_layout_design"
+      ]
+    },
+    {
+      "id": "dye_execution",
+      "label": "Dip or paint eggs in color(s), layering as needed for contrast",
+      "dependsOn": [
+        "pattern_application"
+      ]
+    },
+    {
+      "id": "resist_removal",
+      "label": "Remove tape/wax/guides to reveal sharp geometric contrasts",
+      "dependsOn": [
+        "dye_execution"
+      ]
+    },
+    {
+      "id": "finishing",
+      "label": "Seal with clear coat or matte finish, add embellishments (e.g., gold leaf) if desired",
+      "dependsOn": [
+        "resist_removal"
+      ]
+    }
+  ],
+  "notes": "Use washable markers for sketching geometry before masking; hard-boiled vs blown eggs affect durability and drying time. For precise angles, use mini protractors or 3D-printed geometric stencils."
+}

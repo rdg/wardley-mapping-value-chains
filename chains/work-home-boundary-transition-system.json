@@ -1,0 +1,65 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Work–Home Boundary Transition System",
+  "userNeed": "I want to stop thinking about work when I am at home — to achieve psychological presence, rest, and recharging",
+  "components": [
+    {
+      "id": "boundary_routine_identification",
+      "label": "Identify current work–home transition rituals (or lack thereof)",
+      "dependsOn": []
+    },
+    {
+      "id": "physical_triggers",
+      "label": "Create physical transition cues (e.g., change of clothes, commute ritual, front door pause)",
+      "dependsOn": [
+        "boundary_routine_identification"
+      ]
+    },
+    {
+      "id": "mental_switch_activity",
+      "label": "Implement a short mental switching activity (e.g., 2-min breathwork, stretching, gratitude list)",
+      "dependsOn": [
+        "physical_triggers"
+      ]
+    },
+    {
+      "id": "digital_boundaries",
+      "label": "Set digital boundaries (notification silencing, device charging zone outside bedroom)",
+      "dependsOn": [
+        "boundary_routine_identification"
+      ]
+    },
+    {
+      "id": "scheduled_debrief",
+      "label": "Daily 10-min end-of-work debrief (what’s done, what’s tomorrow’s priority — then close notebook)",
+      "dependsOn": [
+        "boundary_routine_identification"
+      ]
+    },
+    {
+      "id": "environment_design",
+      "label": "Design home space to support disengagement (e.g., workspace location, visual cues)",
+      "dependsOn": [
+        "physical_triggers",
+        "digital_boundaries"
+      ]
+    },
+    {
+      "id": "evening_routine_triggers",
+      "label": "Anchor homecoming to immediate enjoyable/grounding activity (e.g., tea, walk, music)",
+      "dependsOn": [
+        "mental_switch_activity",
+        "environment_design"
+      ]
+    },
+    {
+      "id": "weekly_review_and_reset",
+      "label": "Weekly 30-min review to prevent overflow (plan next week, declutter mental inbox)",
+      "dependsOn": [
+        "scheduled_debrief"
+      ]
+    }
+  ],
+  "notes": "Neuroscience backs micro-transitions: a 2–5 min ritual reduces cortisol and primes parasympathetic state. Start small — one consistent trigger (e.g., 30-sec deep breath at front door). Track subjective presence on a scale of 1–5 before and after rituals for 7 days to validate impact. Avoid 'just checking email' during transition — it resets the boundary every time."
+}

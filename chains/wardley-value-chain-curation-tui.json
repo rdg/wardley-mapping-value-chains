@@ -1,0 +1,42 @@
+{
+  "action": "new",
+  "title": "Wardley Value Chain Curation TUI",
+  "userNeed": "Interactively build, review, and refine Wardley Mapping value chains through a conversational terminal interface",
+  "components": [
+    {
+      "id": "prompt_engine",
+      "label": "Interactive Prompt Engine",
+      "dependsOn": []
+    },
+    {
+      "id": "chain_validator",
+      "label": "Value Chain Syntax & Logic Validator",
+      "dependsOn": [
+        "prompt_engine"
+      ]
+    },
+    {
+      "id": "dependency_tracker",
+      "label": "Dependency Tree Manager",
+      "dependsOn": [
+        "chain_validator"
+      ]
+    },
+    {
+      "id": "visualization_renderer",
+      "label": "CLI Value Chain Renderer",
+      "dependsOn": [
+        "dependency_tracker"
+      ]
+    },
+    {
+      "id": "export_module",
+      "label": "Chain Exporter (JSON/GraphViz)",
+      "dependsOn": [
+        "visualization_renderer"
+      ]
+    }
+  ],
+  "notes": "Key dependencies: chain validation enables safe editing, dependency tracking enforces graph integrity, and rendering provides visibility into structure. Export allows reuse outside TUI. Consider UX traps: users may want to jump between components in non-linear order — support 'focus switching' in the prompt engine.",
+  "forkedFrom": null
+}

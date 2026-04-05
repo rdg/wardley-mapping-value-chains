@@ -1,0 +1,61 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Conversational TUI für Value Chains (Wardley Maps)",
+  "userNeed": "Benutzer*innen benötigen eine interaktive Konsole (TUI), um Value Chains für Wardley Maps effizient zu erstellen, zu bearbeiten und zu analysieren – direkt im Terminal.",
+  "components": [
+    {
+      "id": "chain_store",
+      "label": "Chain Store (Rootkomponente für Speicherung und Verwaltung)",
+      "dependsOn": []
+    },
+    {
+      "id": "parser",
+      "label": "Natural Language Parser für Value Chains",
+      "dependsOn": [
+        "chain_store"
+      ]
+    },
+    {
+      "id": "editor_ui",
+      "label": "Interaktiver Editor mit TUI-Framework (z. B. blessed, ink)",
+      "dependsOn": [
+        "chain_store",
+        "parser"
+      ]
+    },
+    {
+      "id": "validator",
+      "label": "Wardley-konformer Validator für Value Chain-Strukturen",
+      "dependsOn": [
+        "chain_store",
+        "parser"
+      ]
+    },
+    {
+      "id": "mapper_export",
+      "label": "Export nach Wardley Map-Format (z. B. JSON oder YAML)",
+      "dependsOn": [
+        "chain_store",
+        "validator"
+      ]
+    },
+    {
+      "id": "visualisation_layer",
+      "label": "Minimaler visueller Output (z. B. ASCII- oder Unicode-basierte Darstellung)",
+      "dependsOn": [
+        "chain_store",
+        "mapper_export"
+      ]
+    },
+    {
+      "id": "history_log",
+      "label": "Versionierung undUndo-Funktionalität für Value Chains",
+      "dependsOn": [
+        "chain_store",
+        "editor_ui"
+      ]
+    }
+  ],
+  "notes": "Die Chain Store ist der zentrale Speicher – alle anderen Komponenten hängen von ihr ab. Der Parser muss semantisch robust sein, um Value-Chain-Sprache (z. B. 'Zuverlässige Lieferung von…') korrekt zu parsen. Der Validator stellt sicher, dass die resultierende Chain Wardley-konform ist (eine Wurzelkommponente, hierarchische Abhängigkeiten). Die TUI sollte möglichst plattformunabhängig sein und auf ncurses/ANSI-Ebenen laufen. Wichtig: Die Export-Formate müssen mit aktuellen Wardley-Map Tools (z. B. Wardley Maps CLI oder Web-App) kompatibel sein."
+}

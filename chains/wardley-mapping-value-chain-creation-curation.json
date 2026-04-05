@@ -1,0 +1,72 @@
+{
+  "action": "update",
+  "title": "Wardley Mapping Value Chain Creation & Curation",
+  "userNeed": "To interactively construct and refine Wardley Value Chains in a conversational text-based interface (TUI) with real-time feedback, visual cues, and stepwise guidance.",
+  "components": [
+    {
+      "id": "user_needs_identification",
+      "label": "Identify Core User Needs",
+      "dependsOn": []
+    },
+    {
+      "id": "value_chain_decomposition",
+      "label": "Decompose Needs into Components",
+      "dependsOn": [
+        "user_needs_identification"
+      ]
+    },
+    {
+      "id": "component_dependency_mapping",
+      "label": "Map Component Dependencies",
+      "dependsOn": [
+        "value_chain_decomposition"
+      ]
+    },
+    {
+      "id": "evolution_stage_estimation",
+      "label": "Estimate Component Evolution Stage",
+      "dependsOn": [
+        "component_dependency_mapping"
+      ]
+    },
+    {
+      "id": "gap_analysis",
+      "label": "Perform Gap & Capability Analysis",
+      "dependsOn": [
+        "evolution_stage_estimation"
+      ]
+    },
+    {
+      "id": "tui_interaction_layer",
+      "label": "Design Conversational TUI Interaction Layer",
+      "dependsOn": [
+        "user_needs_identification"
+      ]
+    },
+    {
+      "id": "feedback_integration",
+      "label": "Integrate Real-Time Feedback & Clarifications",
+      "dependsOn": [
+        "tui_interaction_layer"
+      ]
+    },
+    {
+      "id": "visual_cue_generation",
+      "label": "Generate Minimal Text-Based Visual Cues (ASCII/Unicode DAG)",
+      "dependsOn": [
+        "component_dependency_mapping",
+        "feedback_integration"
+      ]
+    },
+    {
+      "id": "evolution_state_tracking",
+      "label": "Track & Update Evolution State Iteratively",
+      "dependsOn": [
+        "evolution_stage_estimation",
+        "visual_cue_generation"
+      ]
+    }
+  ],
+  "notes": "Key additions for TUI: (1) interaction must be stepwise, with explicit prompts and options — never ambiguous; (2) visual cues should use ASCII art to represent mapping axes and components; (3) feedback loop must support correction, expansion, and undo without loss of prior decisions. Strategic risk: over-automating evolution stage estimation — keep human-in-the-loop where uncertainty is high.",
+  "forkedFrom": null
+}

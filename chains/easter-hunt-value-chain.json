@@ -1,0 +1,77 @@
+{
+  "action": "new",
+  "title": "Easter Hunt Value Chain",
+  "userNeed": "Children and families want an engaging, safe, and memorable Easter egg hunt experience.",
+  "components": [
+    {
+      "id": "event_concept",
+      "label": "Event Concept & Theme",
+      "dependsOn": []
+    },
+    {
+      "id": "location_selection",
+      "label": "Location Selection & Permitting",
+      "dependsOn": [
+        "event_concept"
+      ]
+    },
+    {
+      "id": "egg_preparation",
+      "label": "Egg Design & Preparation ( Physical/Digital )",
+      "dependsOn": [
+        "event_concept",
+        "location_selection"
+      ]
+    },
+    {
+      "id": "clue_creation",
+      "label": "Clue Design & Distribution System",
+      "dependsOn": [
+        "event_concept",
+        "location_selection"
+      ]
+    },
+    {
+      "id": "safety_risk_assessment",
+      "label": "Safety & Risk Assessment Plan",
+      "dependsOn": [
+        "location_selection"
+      ]
+    },
+    {
+      "id": "volunteer_coordination",
+      "label": "Volunteer Recruitment & Training",
+      "dependsOn": [
+        "location_selection",
+        "safety_risk_assessment"
+      ]
+    },
+    {
+      "id": "marketing_communication",
+      "label": "Marketing & Participant Communication",
+      "dependsOn": [
+        "event_concept",
+        "location_selection"
+      ]
+    },
+    {
+      "id": "execution",
+      "label": "Day-of Execution & Real-time Management",
+      "dependsOn": [
+        "egg_preparation",
+        "clue_creation",
+        "volunteer_coordination",
+        "safety_risk_assessment"
+      ]
+    },
+    {
+      "id": "cleanup_post_event",
+      "label": "Cleanup & Feedback Collection",
+      "dependsOn": [
+        "execution"
+      ]
+    }
+  ],
+  "notes": "Key dependencies: Safety must be addressed before execution; egg and clue design should align with location constraints. Consider accessibility, weather backup plans, and inclusive design for diverse age groups.",
+  "forkedFrom": null
+}

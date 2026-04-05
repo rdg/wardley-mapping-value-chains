@@ -1,0 +1,71 @@
+{
+  "action": "new",
+  "title": "Geometric Easter Egg Painting Process",
+  "userNeed": "Zuverlässig und kreativ Eier mit geometrischen Mustern bemalen",
+  "components": [
+    {
+      "id": "egg_preparation",
+      "label": "Eier vorbereiten (boilen, trocknen)",
+      "dependsOn": []
+    },
+    {
+      "id": "material_selection",
+      "label": "Pinsel, Farben und Schablonen wählen",
+      "dependsOn": [
+        "egg_preparation"
+      ]
+    },
+    {
+      "id": "pattern_design",
+      "label": "Geometrisches Muster entwerfen (z. B. Streifen, Zickzack, Punkte)",
+      "dependsOn": [
+        "material_selection"
+      ]
+    },
+    {
+      "id": "stencil制作",
+      "label": "Schablonen aus Papier oder Karton anfertigen (optional)",
+      "dependsOn": [
+        "pattern_design"
+      ]
+    },
+    {
+      "id": "base_coating",
+      "label": "Grundfarbe auftragen und trocknen lassen",
+      "dependsOn": [
+        "material_selection"
+      ]
+    },
+    {
+      "id": "masking_taping",
+      "label": "Flächen abkleben mit Klebeband für scharfe Kanten",
+      "dependsOn": [
+        "base_coating",
+        "pattern_design"
+      ]
+    },
+    {
+      "id": "secondary_color_application",
+      "label": "Zweite Farbschicht oder Musterfarbe auftragen",
+      "dependsOn": [
+        "masking_taping"
+      ]
+    },
+    {
+      "id": "unmasking_cleaning",
+      "label": "Abklebung entfernen und Ei reinigen",
+      "dependsOn": [
+        "secondary_color_application"
+      ]
+    },
+    {
+      "id": "final_sealing",
+      "label": "Schutzlack auftragen zur Haltbarkeit",
+      "dependsOn": [
+        "unmasking_cleaning"
+      ]
+    }
+  ],
+  "notes": "Schablonen oder Klebeband garantieren saubere geometrische Kanten. Acrylfarben trocknen schnell und haften gut auf Eierhaut. Wenn Eier roh bemalt werden, gilt: sanft behandeln und gut belüften; besser gekochte Eier für Robustheit. Für komplexe Muster: zuerst kleiner testen, bevor das finale Ei bemalt wird.",
+  "forkedFrom": null
+}

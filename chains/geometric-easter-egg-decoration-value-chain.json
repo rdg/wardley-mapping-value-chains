@@ -1,0 +1,47 @@
+{
+  "action": "new",
+  "title": "Geometric Easter Egg Decoration Value Chain",
+  "userNeed": "I want to decorate hard-boiled or blown-out Easter eggs with precise, symmetrical geometric patterns using accessible tools and safe materials.",
+  "components": [
+    {
+      "id": "pattern_design",
+      "label": "Design geometric patterns",
+      "dependsOn": []
+    },
+    {
+      "id": "material_selection",
+      "label": "Select safe, durable decorating materials",
+      "dependsOn": []
+    },
+    {
+      "id": "egg_preparation",
+      "label": "Prepare and clean egg surface",
+      "dependsOn": []
+    },
+    {
+      "id": "pattern_transference",
+      "label": "Transfer pattern to egg surface",
+      "dependsOn": [
+        "pattern_design",
+        "egg_preparation"
+      ]
+    },
+    {
+      "id": "paint_application",
+      "label": "Apply paint using stencils, masks, or freehand",
+      "dependsOn": [
+        "pattern_transference",
+        "material_selection"
+      ]
+    },
+    {
+      "id": "curing_and_sealing",
+      "label": "Cure paint and apply protective coating",
+      "dependsOn": [
+        "paint_application"
+      ]
+    }
+  ],
+  "notes": "Geometric patterns require precision; stencils or masking tape are highly recommended over freehand. Use acrylic craft paints diluted with water for smooth coverage. Consider egg type (blown-out vs hard-boiled) — blown-out eggs allow for finer detail and longer display. Risk: paint cracking on curved surfaces; apply thin coats.",
+  "forkedFrom": null
+}

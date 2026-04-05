@@ -1,0 +1,57 @@
+{
+  "action": "new",
+  "title": "Wardley Map Curation App",
+  "userNeed": "I want an app that helps individuals and teams create, edit, share, and evolve Wardley Maps collaboratively",
+  "components": [
+    {
+      "id": "user_auth",
+      "label": "User Authentication (signup, login, permissions)",
+      "dependsOn": []
+    },
+    {
+      "id": "map_editor_interface",
+      "label": "Interactive Map Editor (nodes, evolution axes, label placement)",
+      "dependsOn": [
+        "user_auth"
+      ]
+    },
+    {
+      "id": "component_library",
+      "label": "Component Library (common nodes: hardware, software, people, processes)",
+      "dependsOn": [
+        "map_editor_interface"
+      ]
+    },
+    {
+      "id": "evolution_validator",
+      "label": "Evolution Axis Validation (compliance with Burton/Norman guidelines)",
+      "dependsOn": [
+        "component_library"
+      ]
+    },
+    {
+      "id": "story_mode",
+      "label": "Story Mode (slide view for storytelling via map progression)",
+      "dependsOn": [
+        "map_editor_interface"
+      ]
+    },
+    {
+      "id": "export_and_share",
+      "label": "Export & Share (PNG, SVG, JSON; link sharing with access control)",
+      "dependsOn": [
+        "map_editor_interface",
+        "story_mode"
+      ]
+    },
+    {
+      "id": "version_history",
+      "label": "Version History & Revert (track changes per session/user)",
+      "dependsOn": [
+        "export_and_share"
+      ]
+    }
+  ],
+  "notes": "Core challenge: balance simplicity for beginners with expressiveness for experts. Must support Wardley’s original notation (e.g., 'uv', 'hidden' axes) and community extensions. Consider offline-first architecture for field use; sync on reconnect. Critical dependency: robust undo/redo and node relationship tracking (e.g., 'dependsOn') — map integrity hinges on this.",
+  "forkedFrom": null
+}

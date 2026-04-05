@@ -1,0 +1,71 @@
+{
+  "action": "new",
+  "title": "Geometric Easter Egg Painting Value Chain",
+  "userNeed": "I want to paint Easter eggs with geometric patterns using accessible tools and techniques.",
+  "components": [
+    {
+      "id": "egg_selection",
+      "label": "Select and prepare hard-boiled or blown eggs",
+      "dependsOn": []
+    },
+    {
+      "id": "pattern_design",
+      "label": "Design geometric patterns (e.g., triangles, stripes, grids)",
+      "dependsOn": [
+        "egg_selection"
+      ]
+    },
+    {
+      "id": "material_preparation",
+      "label": "Prepare paints, brushes, and masking materials (e.g., tape, stencils)",
+      "dependsOn": [
+        "egg_selection",
+        "pattern_design"
+      ]
+    },
+    {
+      "id": "masking_application",
+      "label": "Apply masking tape or stencils to create geometric boundaries",
+      "dependsOn": [
+        "material_preparation"
+      ]
+    },
+    {
+      "id": "paint_application",
+      "label": "Paint base and pattern layers using appropriate brushes or spray",
+      "dependsOn": [
+        "masking_application"
+      ]
+    },
+    {
+      "id": "layer_drying",
+      "label": "Allow layers to dry between applications",
+      "dependsOn": [
+        "paint_application"
+      ]
+    },
+    {
+      "id": "mask_removal",
+      "label": "Carefully remove tape/stencils to reveal clean geometric lines",
+      "dependsOn": [
+        "layer_drying"
+      ]
+    },
+    {
+      "id": "sealing",
+      "label": "Apply clear sealant (optional, for durability and shine)",
+      "dependsOn": [
+        "mask_removal"
+      ]
+    },
+    {
+      "id": "display_preparation",
+      "label": "Prepare display stand or nest for finished eggs",
+      "dependsOn": [
+        "sealing"
+      ]
+    }
+  ],
+  "notes": "Key risks: paint bleeding under tape if applied incorrectly, over-layering causing cracks. Use rubber bands for circular pattern constraints and masking tape with clean edges (e.g., painter’s tape). For blown eggs, inject paint via small holes to avoid cracking. Geometric precision benefits from pre-printed templates or laser-cut stencils if accessible.",
+  "forkedFrom": null
+}

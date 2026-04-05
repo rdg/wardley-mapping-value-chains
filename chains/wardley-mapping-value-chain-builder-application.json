@@ -1,0 +1,80 @@
+{
+  "action": "new",
+  "forkedFrom": null,
+  "title": "Wardley Mapping Value Chain Builder Application",
+  "userNeed": "I want to build a tool that helps users create, edit, visualize, and share Wardley mapping-style value chains—especially for boundary, transition, and capability analysis",
+  "components": [
+    {
+      "id": "user_identity_and_auth",
+      "label": "User identity and authentication (anonymous or persistent accounts)",
+      "dependsOn": []
+    },
+    {
+      "id": "chain_editor_interface",
+      "label": "Core editor UI: drag-and-drop components, dependency lines, labeling",
+      "dependsOn": [
+        "user_identity_and_auth"
+      ]
+    },
+    {
+      "id": "json_storage_backend",
+      "label": "Backend storage for chain data (schema: title, userNeed, components, dependsOn)",
+      "dependsOn": [
+        "user_identity_and_auth"
+      ]
+    },
+    {
+      "id": "visualization_engine",
+      "label": "Rendering engine: topological layout (top-down hierarchy), dependency arrows, node grouping",
+      "dependsOn": [
+        "chain_editor_interface",
+        "json_storage_backend"
+      ]
+    },
+    {
+      "id": "template_library",
+      "label": "Pre-built templates (e.g., boundary transitions, skill acquisition, product launches)",
+      "dependsOn": [
+        "chain_editor_interface"
+      ]
+    },
+    {
+      "id": "versioning_and_history",
+      "label": "Version control for chains (fork → diff → merge)",
+      "dependsOn": [
+        "json_storage_backend"
+      ]
+    },
+    {
+      "id": "sharing_and_export",
+      "label": "Export options: PNG, SVG, Markdown, shareable link; public/private toggles",
+      "dependsOn": [
+        "visualization_engine"
+      ]
+    },
+    {
+      "id": "collaborative_edits",
+      "label": "Real-time or async collaboration (comments, approval workflow)",
+      "dependsOn": [
+        "versioning_and_history",
+        "sharing_and_export"
+      ]
+    },
+    {
+      "id": "analytics_and_insights",
+      "label": "Analytics: how often edges cross modality lines, centrality of components (hints at bottlenecks)",
+      "dependsOn": [
+        "visualization_engine"
+      ]
+    },
+    {
+      "id": "mobile_support",
+      "label": "Responsive UI for mobile/tablet (edit shortcuts, tap-to-edit nodes)",
+      "dependsOn": [
+        "chain_editor_interface",
+        "visualization_engine"
+      ]
+    }
+  ],
+  "notes": "Prioritize editor + JSON storage first — MVP in a week is realistic with libraries like Vue.js + Mermaid or D3. Avoid over-engineering: start with single-user, local-first editing (localStorage), then introduce backend sync. Use component IDs for cross-referencing; enforce acyclic dependencies programmatically. Add ‘notes’ as editable tooltips per node for strategic commentary."
+}
