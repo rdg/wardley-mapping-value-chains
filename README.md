@@ -1,4 +1,4 @@
-# Value Maps
+# Wardley Mapping: Value Maps
 
 A terminal-based conversational tool for building and refining [Wardley value chains](https://wardleymaps.com) with a local LLM.
 
